@@ -1,0 +1,11 @@
+Starting Project Date : 
+	Tahun : 2026
+	Bulan : September
+	Tanggal : 5 
+
+Project Completion Date :
+	Tahun : 2026
+	Bulan : Desember
+	Tanggal : 7
+
+Ini adalah sebuah web percobaan yang hanya menggunakan HTML dan CSS sebagai fondasi nya , Web ini menggunakan referensi dari Dimz Store sebagai ide Utama untuk membuat web ini. Perlu diketahui juga bahwa web ini adalah salah satu web pertama yang dibuat olehku yang masih menggelar nama "junior" sehingga mungkin masih ada kesalahan yang tidak bisa aku perbaiki.
